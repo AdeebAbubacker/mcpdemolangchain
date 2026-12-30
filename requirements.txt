@@ -1,0 +1,10 @@
+ipykernel
+langchain
+langchain-groq
+langchain-mcp-adapters
+mcp
+langgraph
+
+
+
+
